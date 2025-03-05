@@ -9,7 +9,7 @@ A class in C++ is a user-defined template for creating objects. It defines the p
 ## 2. Class Variable
  A class variable is a variable that is shared by all instances (objects) of a class. They are usually used for data that should be consistent across all instances.
 
-[Class Variable](./Example)
+[Class Variable Example](./Example)
 
 ## 3. Constructor
 A constructor is a special member function of a class that is automatically called when an object of the class is created. It is used to initialize the object’s attributes or to perform any setup that the object requires.
