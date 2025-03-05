@@ -1,4 +1,5 @@
-c# OOP Terminology
+# OOP Terminology
+
 ## 1. Class
 A class in C++ is a user-defined template for creating objects. It defines the properties (data members) and behaviors (member functions) the objects created from the class will have. A class serves as a template from which individual objects are instantiated, allowing for encapsulation, inheritance, and polymorphism.
 
