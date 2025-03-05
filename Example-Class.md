@@ -29,4 +29,18 @@ public:
 
     Node(Date* d) : date(d), next(nullptr) {}
 };
+```
+3. Class with Pointer for Date (Dynamic Allocation)
+```cpp
+class DynamicDate {
+private:
+    Date* date;
+
+public:
+    DynamicDate(int d, string m) {
+        date = new Date(d, m);  // Dynamic allocation
+    }
+
+    ~DynamicDate() { delete date; } // Destructor
+};
 
