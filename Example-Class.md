@@ -32,15 +32,15 @@ public:
 ```
 3. Class with Pointer for Date (Dynamic Allocation)
 ```cpp
-class DynamicDate {
+class Date {
 private:
     Date* date;
 
 public:
-    DynamicDate(int d, string m) {
-        date = new Date(d, m);  // Dynamic allocation
+    Date(int d, string m) {
+     date = new Date(d, m);  // Dynamic allocation
     }
 
-    ~DynamicDate() { delete date; } // Destructor
+    ~Date() { delete date; } // Destructor
 };
 
