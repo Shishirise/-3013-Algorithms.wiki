@@ -43,4 +43,18 @@ public:
 
     ~Date() { delete date; } // Destructor
 };
+```
+4. Class with Function for Date
+```cpp
+class Date {
+public:
+    int day;
+    int month;
+    int year;
 
+    // Constructor to initialize the Date object
+    Date(int d, int m, int y);
+
+    // Function to add days to the current date and return a boolean for success/failure
+    bool addDays(int days);
+};
