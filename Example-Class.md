@@ -1,4 +1,4 @@
-1. Class with int and string for Date
+##1. Class with int and string for Date
 ```cpp
 class Date {
 private:
@@ -11,7 +11,8 @@ public:
 };
 ```
 
-2. Class for Linked List Node with Date
+##2. Class for Linked List Node with Date
+```cpp
 class Date {
 public:
     int day;
