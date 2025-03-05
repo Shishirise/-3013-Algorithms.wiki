@@ -3,6 +3,9 @@
 ## 1. Class
 A class in C++ is a user-defined template for creating objects. It defines the properties (data members) and behaviors (member functions) the objects created from the class will have. A class serves as a template from which individual objects are instantiated, allowing for encapsulation, inheritance, and polymorphism.
 
+[Example of a C++ Class](./Example-Class)
+
+
 ## 2. Class Variable
  A class variable is a variable that is shared by all instances (objects) of a class. They are usually used for data that should be consistent across all instances.
 
