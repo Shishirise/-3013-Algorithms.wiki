@@ -9,3 +9,23 @@ public:
     Date(int d, string m) { day = d; month = m; } // Constructor
     void display();
 };
+```
+
+2. Class for Linked List Node with Date
+class Date {
+public:
+    int day;
+    int month;
+    int year;
+    
+    Date(int d, int m, int y) : day(d), month(m), year(y) {}
+};
+
+class Node {
+public:
+    Date* date;
+    Node* next;
+
+    Node(Date* d) : date(d), next(nullptr) {}
+};
+
